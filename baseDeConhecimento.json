@@ -1,0 +1,37 @@
+[
+  {
+    "nome": "Death Note",
+    "anime": "Death Note",
+    "descricao": "Um caderno Shinigami que permite ao usuário matar qualquer pessoa cujo nome seja escrito nele, desde que o rosto da vítima seja conhecido.",
+    "tipo": "Item Mágico",
+    "poder": "Morte instantânea ao escrever o nome da vítima e especificar a causa."
+  },
+  {
+    "nome": "Esferas do Dragão (Dragon Balls)",
+    "anime": "Dragon Ball",
+    "descricao": "Sete esferas místicas que, quando reunidas, invocam um dragão mágico (Shenlong, Porunga, etc.) que concede desejos.",
+    "tipo": "Item Mágico",
+    "poder": "Concessão de desejos, como reviver pessoas ou obter objetos específicos."
+  },
+  {
+    "nome": "EVA-01 (Evangelion Unidade 01)",
+    "anime": "Neon Genesis Evangelion",
+    "descricao": "Uma bio-máquina humanóide gigante, pilotada por Shinji Ikari, essencial para o combate contra entidades conhecidas como Anjos.",
+    "tipo": "Veículo/Mecha",
+    "poder": "Geração de Campo AT (Absolute Terror Field) e entrada no modo 'Berserk' em momentos críticos."
+  },
+  {
+    "nome": "Lâmina Anti-Titã (3D Maneuver Gear Blade)",
+    "anime": "Attack on Titan (Shingeki no Kyojin)",
+    "descricao": "Lâminas descartáveis feitas de um metal ultra-duro, utilizadas pelo Survey Corps para cortar a nuca dos Titãs, seu ponto fraco.",
+    "tipo": "Arma",
+    "poder": "Extrema durabilidade e capacidade de corte, especialmente quando combinada com o Dispositivo de Manobra Tridimensional (DMT)."
+  },
+  {
+    "nome": "Mundo Invertido (Pokébola)",
+    "anime": "Pokémon",
+    "descricao": "Um dispositivo portátil projetado para capturar, armazenar e transportar criaturas Pokémon, transformando-as em energia para confinamento seguro.",
+    "tipo": "Item Tecnológico",
+    "poder": "Permite a captura e o transporte seguro de criaturas poderosas, diminuindo seu tamanho para caber na palma da mão."
+  }
+]
